@@ -1,0 +1,6 @@
+C:\Users\W10\Downloads\Nueva carpeta\biblioteca1\bin\Debug\biblioteca1.dll
+C:\Users\W10\Downloads\Nueva carpeta\biblioteca1\bin\Debug\biblioteca1.pdb
+C:\Users\W10\Downloads\Nueva carpeta\biblioteca1\obj\Debug\biblioteca1.csproj.AssemblyReference.cache
+C:\Users\W10\Downloads\Nueva carpeta\biblioteca1\obj\Debug\biblioteca1.csproj.CoreCompileInputs.cache
+C:\Users\W10\Downloads\Nueva carpeta\biblioteca1\obj\Debug\biblioteca1.dll
+C:\Users\W10\Downloads\Nueva carpeta\biblioteca1\obj\Debug\biblioteca1.pdb
